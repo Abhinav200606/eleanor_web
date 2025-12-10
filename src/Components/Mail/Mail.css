@@ -1,0 +1,141 @@
+.guideSection {
+  background: #F6F1EB;
+  position: relative;
+  padding: 80px 0;
+  font-family: 'Montserrat', sans-serif;
+}
+
+
+.guideContent {
+  display: flex;
+  margin-left: 150px;   
+}
+
+.guideBgText {
+ position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%) rotate(180deg); 
+  font-size: 200px;
+  font-family: 'Playfair Display', serif;
+  color: rgba(200, 190, 180, 0.25);
+  letter-spacing: 5px;
+  writing-mode: vertical-rl; 
+  pointer-events: none;
+  z-index: 1;
+}
+
+.guideLeft,
+.guideRight {
+  position: relative;
+  z-index: 2;
+}
+
+
+.guideLeft {
+  width: 40%;
+  display: flex;
+  justify-content: center;
+}
+
+.guideImg {
+  width: 65%;
+  height: 480px;
+  object-fit: cover;
+}
+
+
+.guideRight {
+  width: 40%;
+  padding: 20px 60px;
+  color: #4A3E36;
+}
+
+.guideTop {
+  font-size: 12px;
+  letter-spacing: 2px;
+  opacity: 0.6;
+}
+
+.guideTitle {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  margin: 10px 0 20px;
+  line-height: 1.3;
+}
+
+.guidePara {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+  width: 80%;
+}
+
+.guideForm {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  gap: 10px;
+}
+
+.guideInput {
+  flex: 1;
+  padding: 12px 14px;
+  border: 1px solid #aaa;
+  background: #fff;
+  font-size: 13px;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.guideBtn {
+  background: #4A3E36;
+  color: #fff;
+  padding: 12px 25px;
+  border: none;
+  font-size: 13px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+  white-space: nowrap;
+}
+
+.guideBtn:hover {
+  opacity: 0.7;
+}
+
+@media (max-width: 900px) {
+  .guideBgText { display: none; }
+
+  .guideContent {
+    margin-left: 0;        
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .guideLeft,
+  .guideRight {
+    width: 100%;
+  }
+
+  .guideImg {
+    width: 90%;
+    height: 300px;
+  }
+
+  .guideRight {
+    padding: 20px 30px;
+  }
+
+ .guideForm {
+  flex-direction: column;
+  width: 90%;
+  max-width: 350px;
+  margin: 0 auto;
+}
+
+.guideInput,
+.guideBtn {
+  width: 100%;
+}
+}

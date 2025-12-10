@@ -1,0 +1,102 @@
+
+.secondPage {
+  background: #F6F1EB;
+  padding: 100px 20px;
+  font-family: 'Playfair Display', serif;
+  color: #3a3733;
+}
+
+
+.ejLogo {
+  width: 75px;
+  height: 110px;
+  border: 1.5px solid #8d8578;
+  border-radius: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: 'Playfair Display', serif;
+  letter-spacing: 2px;
+  font-size: 38px;
+  color: #4e453b;
+  position: relative;
+  background: transparent;
+}
+
+
+.ejLogo::after {
+  content: "";
+  position: absolute;
+  top: -6px;
+  left: -6px;
+  width: calc(100% + 12px);
+  height: calc(100% + 12px);
+  border-radius: 40px;
+  border: 1.5px solid #8d8578;
+  opacity: 0.9;
+}
+
+
+.secondTitle {
+  font-size: 2.4rem;
+  font-weight: 400;
+  line-height: 1.4;
+  margin-top: 20px;
+  margin-bottom: 15px;
+}
+
+
+.secondPara {
+  width: 600px;
+  max-width: 90%;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 10px auto 25px auto;
+  color: #4d4945;
+}
+
+
+.seeWorkBtn {
+  border: 1px solid #4d4945;
+  background: transparent;
+  padding: 12px 32px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 13px;
+  letter-spacing: 1.5px;
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+.seeWorkBtn:hover {
+  background: #4d4945;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .secondTitle {
+    font-size: 2rem;
+  }
+
+  .secondPara {
+    font-size: 13px;
+    width: 90%;
+  }
+}
+
+@media (max-width: 480px) {
+  .ejLogo {
+    width: 60px;
+    height: 60px;
+    font-size: 16px;
+  }
+
+  .secondTitle {
+    font-size: 1.7rem;
+  }
+
+  .seeWorkBtn {
+    padding: 10px 28px;
+    font-size: 12px;
+  }
+}

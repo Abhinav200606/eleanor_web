@@ -1,0 +1,81 @@
+.servicesSection {
+  background: #F6F1EB;
+  padding: 100px 20px;
+  font-family: 'Playfair Display', serif;
+  color: #3a3733;
+}
+
+.servicesRow {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.serviceCard {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.serviceImg {
+  width: 290px;
+  height: 370px;
+  object-fit: cover;
+  transition: transform 0.6s ease, filter 0.6s ease;
+}
+
+.serviceCard:hover .serviceImg {
+  transform: scale(1.05);
+  filter: brightness(0.9);
+}
+
+
+.serviceNo {
+  margin-top: 15px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 12px;
+  color: #8e8677;
+  letter-spacing: 3px;
+}
+
+.serviceTitle {
+  font-size: 15px;
+  margin-top: 5px;
+  letter-spacing: 1px;
+  font-family: 'Montserrat', sans-serif;
+}
+@media (max-width: 992px) {
+  .serviceImg {
+    width: 260px;
+    height: 340px;
+  }
+}
+
+@media (max-width: 768px) {
+  .servicesRow {
+    gap: 30px;
+  }
+
+  .serviceImg {
+    width: 230px;
+    height: 300px;
+  }
+}
+
+@media (max-width: 480px) {
+  .servicesSection {
+    padding: 60px 10px;
+  }
+
+  .serviceImg {
+    width: 200px;
+    height: 260px;
+  }
+
+  .serviceTitle {
+    font-size: 14px;
+  }
+}

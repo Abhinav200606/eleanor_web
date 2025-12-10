@@ -1,0 +1,165 @@
+.aboutSection {
+  display: flex;
+  height: 100vh;            
+  width: 100%;
+  font-family: 'Playfair Display', serif;
+  background: #F6F1EB;
+}
+
+.aboutLeft {
+  position: relative;
+  width: 50%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.aboutBg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(0.75) blur(2px);
+}
+
+.aboutLeft::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  left: 0;
+  top: 0;
+  background: rgba(120, 60, 40, 0.18);
+  pointer-events: none;
+}
+
+.aboutPerson {
+ position: absolute;
+  bottom: 5%;
+  left: 22%;
+  width: 45%;
+  height: auto;
+  max-height: 550px;
+  object-fit: cover;
+  box-shadow: 0px 5px 30px rgba(0,0,0,0.25);
+  border-radius: 2px;
+}
+
+.aboutRight {
+  width: 50%;
+  height: 100%;
+  background: #4A3E36;
+  color: #fff;
+  padding: 80px 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.aboutRole {
+  font-size: 12px;
+  letter-spacing: 3px;
+  opacity: 0.7;
+}
+
+.aboutName {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  margin: 15px 0 20px;
+}
+
+.aboutText {
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+.aboutBtn {
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #fff;
+  width: 140px;
+  color: #fff;
+  padding: 0;
+  font-size: 12px;
+  letter-spacing: 2px;
+  cursor: pointer;
+  font-family: 'Montserrat', sans-serif;
+  text-transform: uppercase;
+  transition: opacity 0.3s ease;
+}
+
+.aboutBtn:hover {
+  opacity: 0.7;
+}
+
+
+@media (max-width: 992px) {
+  .aboutPerson {
+    bottom: 0;
+    left: 10%;
+    width: 60%;
+    max-height: 380px;
+    margin: -80px auto 0 auto; 
+  left: -10px;                
+  }
+
+  .aboutRight {
+    padding: 50px 40px;
+  }
+
+  .aboutName {
+    font-size: 2.4rem;
+  }
+}
+
+
+@media (max-width: 768px) {
+
+  .aboutSection {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .aboutLeft,
+  .aboutRight {
+    width: 100%;
+    height: auto;
+  }
+
+  .aboutPerson {
+    position: relative;
+    width: 60%;
+    max-height: 330px;
+   margin: -80px auto 0 auto; 
+  left: -10px;               
+  bottom: 0;
+  }
+  .aboutBg {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+}
+
+
+@media (max-width: 480px) {
+  .aboutPerson {
+    width: 70%;
+    max-height: 280px;
+    margin-top: -50px;
+  }
+
+  .aboutRight {
+    padding: 40px 25px;
+  }
+
+  .aboutName {
+    font-size: 2rem;
+  }
+  .aboutBg {
+  object-position: center 10%;
+}
+
+}

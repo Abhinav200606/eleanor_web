@@ -1,0 +1,224 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Montserrat', sans-serif;
+  background: #F6F1EB; 
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.home {
+  background-size: 100%;
+  height: 100vh;
+  position: relative;
+  font-family: 'Playfair Display', serif;
+}
+
+.home::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.35); 
+  z-index: 1;
+}
+
+.homeContent,
+.homeOne {
+  position: relative;
+  z-index: 2;
+}
+.scrollArrow {
+  position: relative;
+  color: #fff;
+  cursor: pointer;
+  font-size: 20px;
+  margin-top: 35px;
+  opacity: 0.8;
+}
+
+.scrollArrow::before {
+  content: "";
+  width: 2px;
+  height: 30px;
+  background: #fff;
+  position: absolute;
+  top: -32px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.scrollArrow:hover {
+  opacity: 1;
+  transform: translateY(4px);
+}
+
+.homeOne {
+  position: absolute;
+  top: 0;
+  font-size: 14px;
+  z-index: 10;
+}
+
+.mediaIcons a {
+  color: #fff;
+  font-size: 13px;
+  transition: opacity 0.3s ease;
+}
+
+.mediaIcons a:hover {
+  opacity: 0.7;
+}
+
+.Title {
+  font-family: 'Playfair Display', serif;
+  letter-spacing: 2px;
+  font-size: 14px;
+  color: #fff;
+}
+
+.TittleDown {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: #fff;
+}
+
+.inquireBtn {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 11px;
+  letter-spacing: 2px;
+  color: #fff;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.inquireBtn:hover {
+  opacity: 0.7;
+}
+
+.menu {
+  font-size: 22px;
+  color: #fff;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.menu:hover {
+  opacity: 0.7;
+}
+
+.homeContent {
+  text-align: center;
+  color: #fff;
+  max-width: 800px;
+  padding: 0 20px;
+}
+
+.heroHeading {
+  font-size: 3.2rem;
+  line-height: 1.4;
+  font-weight: 300;
+}
+
+.italic {
+  font-style: italic;
+}
+
+.line {
+  width: 80px;
+  height: 2px;
+  background: #fff;
+  margin: auto;
+}
+
+.establish {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 13px;
+  letter-spacing: 1px;
+  color: #fff;
+}
+
+@media (max-width: 1024px) {
+  .heroHeading {
+    font-size: 2.6rem;
+  }
+
+  .homeOne {
+    padding: 0 30px;
+  }
+
+  .menu {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .home {
+    background-size: cover !important; 
+  }
+
+  .heroHeading {
+    font-size: 2.2rem;
+  }
+
+  .homeOne {
+    padding: 0 20px;
+  }
+
+  .mediaIcons a {
+    font-size: 12px;
+  }
+  .logo-block {
+    position: absolute;
+    top: 60px;        
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .inquireBtn {
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+
+  .Title {
+    font-size: 12px;
+  }
+
+  .TittleDown {
+    font-size: 9px;
+  }
+}
+
+@media (max-width: 480px) {
+  .heroHeading {
+    font-size: 1.7rem;
+    line-height: 1.3;
+  }
+
+  .menu {
+    font-size: 18px;
+  }
+
+  .homeOne {
+    gap: 10px;
+  }
+
+  .mediaIcons {
+    gap: 10px;
+  }
+
+  .line {
+    width: 40px;
+  }
+
+  .establish {
+    font-size: 11px;
+  }
+}
